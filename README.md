@@ -38,6 +38,8 @@ These findings describe observational associations, not causal relationships.
 
 ## Data Warehouse Architecture
 
+![Georgia Crash and Weather Warehouse Schema](DW_Star_Schema_Diagram.png)
+
 The warehouse consists of two primary fact tables:
 
 - `fact_crash`: Individual crash records with severity, time, location, and animal involvement.
